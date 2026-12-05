@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Preserve imported WordPress text in sanitized, per-page JSON and a small searchable manifest; lazy-load article bodies to keep the homepage light.
+- Keep bookings as explicit WhatsApp handoffs rather than simulated stored reservations, so customers reach the existing business contact directly.
+- Rehost and optimize original content images using asset pointers, and retain original article paths through the catch-all content route.
