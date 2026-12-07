@@ -1,0 +1,2239 @@
+{
+  "internal": [
+    {
+      "path": "",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "10-أخطاء-يرتكبها-العملاء-أثناء-نقل-عفش-و",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "100-سؤال-وجواب-حول-نقل-عفش-الكويت-الدليل-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "blog",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "capital-furniture-moving-kuwait",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "furniture-moving-services-kuwait",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "kuwait-furniture-moving",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "moving-furniture-farwaniya",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "mubarak-al-kabeer-furniture-moving",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "naql-afsh-al-jahra",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "souqna-kuwait",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أخطاء-نقل-العفش-في-الكويت-التي-قد-تكلفك",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أرخص-شركات-النقل-الموجودة-بالكويت-هل-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أرخص-شركة-نقل-عفش-الكويت-أم-أفضل-شركة-نق",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أرخص-نقل-عفش-في-الكويت-بخصومات-حقيقية-و",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "أرخص-نقل-عفش-في-الكويت-خصم-30-فك-وتغليف-و",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أرقام-نقل-عفش-الكويت-66086563-أفضل-شركة-نقل-أث",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "أسرار-الحفاظ-على-عفشك-أثناء-النقل-من-خب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أسرار-نقل-عفش-الكويت-بدون-خدوش-أو-كسور-12",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أسرع-نقل-عفش-في-الكويت-خلال-ساعة-خصم-40-وف",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "أسعار-نقل-العفش-في-الكويت-2026-خصم-30-فك-وترك",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أسعار-نقل-العفش-في-الكويت-2026-خصم-40-فك-وترك",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أسعار-نقل-عفش-الكويت-اليوم-2026-تكلفة-نق",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-5-شركات-نقل-عفش-في-الكويت-مقارنة-حق",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركات-نقل-عفش-في-الكويت-2026-مقارنة-حق",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-شركات-ومنازل-مع-التغليف-و",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-الكويت-2026-فك-وتركيب-وتغ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-الكويت-بخصومات-تصل-إل",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-الكويت-خدمات-احترا",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-بالكويت-24-ساعة-أسعار",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-بالكويت-بأسعار-نار-ر",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-في-الأحمدي-24-ساعة-مع-فك",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-في-الكويت-2026-أرخص-الأسع",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-في-الكويت-بأسعار-رخيص",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-في-الكويت-مقارنة-شام",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-مدينة-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-شركة-نقل-عفش-مدينة-الكويت-خصومات",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-محلات-الأثاث-في-الكويت-وأقوى-العر",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-نقل-عفش-الكويت-بين-جميع-المحافظات",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-نقل-عفش-حولي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-نقل-عفش-حولي-نقل-عفش-حولي-رخيص-وآ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-نقل-عفش-حولي-نقل-عفش-حولي-رخيص-وآمن",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أفضل-نقل-عفش-مدينة-الكويت-66086563-نقل-أثاث-ال",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "أهم-10-شركات-نقل-أثاث-في-الكويت-2026-مقارنة-ح",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "اتصل-بنا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "اتصل-بنا-شركة-الحسن-والحسين-لنقل-عفش-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "ارخص-نقل-عفش-في-الكويت-خصم-30-فك-وتركيب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "ارخص-نقل-عفش-في-الكويت-خصم-40-فك-وتركيب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "ارقام-نقل-عفش-الكويت-66086563-أفضل-شركة-نقل-عف",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "ازاي-تحافظ-على-عفشك-أثناء-النقل-نقل-عف",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "اسعار-نقل-عفش-الكويت-لدينا-افضل-سعر-واف",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "الحسن-والحسين-موجودين-في-كل-مكان-بالكو",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "الحسن-والحسين-موجودين-في-كل-مكان-بالكو-2",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "الحسن-والحسين-نقل-عفش-الكويت-افضل-خدمة",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "الدليل-الشامل-لاختيار-أفضل-شركة-نقل-عف",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "الدليل-الشامل-لنقل-العفش-الأسعار-رقم",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "الدليل-الشامل-لنقل-العفش-في-الكويت-2026-أك",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "الفرق-بين-نقل-عفش-العادي-ونقل-عفش-مع-الف",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "بتدور-علي-شركة-نقل-عفش-رخيصه-بالكويت-لا",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "بوابة-عروض-هلا-فبراير-ونقل-عفش-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "تجربة-نقل-عفش-كاملة-خلال-ساعة-الوقت-وا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "تجهيز-منزلك-الجديد-في-الكويت-بعد-النقل",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "حلول-نقل-الأثاث-والأغراض-في-الكويت-حسب",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "خدمات-نقل-الأثاث-من-منزل-إلى-آخر-في-الكو",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "خدمة-نقل-عفش-حولي-الكويت-نقل-أثاث-رخيص",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "دليل-أسعار-نقل-عفش-في-الكويت-2026-الأسعا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "دليل-الانتقال-إلى-منزل-جديد-في-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "دليل-الانتقال-الذكي-للعائلات-الجديدة",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "دليل-نقل-العفش-في-الكويت-2026-الأسعار،-الخ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "دليل-نقل-العفش-في-الكويت-50-سؤال-وجواب-قب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "دليل-نقل-عفش-الكويت-في-كل-محافظة-حلول",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-أرخص-نقل-عفش-في-الكويت-66086563-خدمة-سريعة",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-شركة-نقل-عفش-في-الفروانية-24-ساعة-أس",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-24-ساعة-بخصم-30-فك-وتركيب-مجاني",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-24-ساعة-بخصم-30-فك-وتركيب-مجاني-2",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-الجهراء-66086563-أفضل-شركة-نقل-بأس",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-الجهراء66086563-أفضل-شركة-نقل-بأ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-السالمية-66086563-نقل-عفش-السالمي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-السالمية-نقل-عفش-رخيص-في-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-الكويت-66086563-أقرب-شركة-نقل-عفش-ب",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-نقل-عفش-الكويت-66086563-افضل-سعر-نقل-عفش-وا",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-نقل-عفش-الكويت-66086563-شركة-نقل-عفش-في-الك",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-نقل-عفش-الكويت-الآن-66086563-أسرع-استجابة",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-نقل-عفش-المنطقة-العاشرة-أسرع-خدمة",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-حولي-نقل-عفش-رخيص-بحولي-66086563-2",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-خلال-ساعه-نقل-عفش-رخيص-شام",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-نقل-عفش-رخيص-بالكويت-اتصل-الآن-66086563-أ",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-نقل-عفش-سريع-ورخيص-اتصل-الآن-66086563",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-نقل-عفش-سلوى-66086563-أسرع-خدمة-نقل-عفش-بأس",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "رقم-نقل-عفش-في-الكويت-الآن-66086563-خدمة-سريعة",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "رقم-نقل-عفش-مدينة-الكويت-66086563-نقل-عفش-العا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "سيارات-نقل-عفش-الكويت-خصم-30-فك-وتغليف-وت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "سياسة-الخصوصية",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "شركة-نقل-عفش-الحسن-والحسين-نقل-أثاثك-ب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "شركة-نقل-عفش-الكويت-66086563-أفضل-خدمات-نقل-أث",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "شركة-نقل-عفش-الكويت-أفضل-خدمات-نقل-ال",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "شركة-نقل-عفش-الكويت-تغليف-ونقل-احترافي",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "شركة-نقل-عفش-الكويت-خبرة،-أمان،-وأسع",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "شركة-نقل-عفش-الكويت-رقم-نقل-عفش-66086563-فك-وتر",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "شركة-نقل-عفش-بالكويت-66086563",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "شركة-نقل-عفش-بالكويت-احترافية-كاملة",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "شركة-نقل-عفش-بالكويت-خدمات-احترافية",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "شركة-نقل-عفش-خبرة-ارخص-نقل-عفش-بالكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "شركة-نقل-عفش-صباح-السالم-رخيص-وباحتراف",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "شركة-نقل-عفش-مضمونة-وموثوقة-في-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "شلون-تختار-نقل-عفش-رخيص-بالكويت-بدون-خس",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "عدد-سكان-الكويت-2026-حسب-المحافظات-والمنا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "عمال-نقل-عفش-الكويت-بأعلى-مستوى-من-الاح",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "عمال-نقل-عفش-الكويت-نقل-عفش-رخيص-66086563-داخل",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "عمال-نقل-عفش-حولي-الكويت-أفضل-خدمات-ال",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "عمال-نقل-عفش-ونقل-عفش-رخيص-في-الكويت-خص",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "فني-نقل-عفش-الكويت-خبراء-فك-وتركيب-الأ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "فيديو-عملي-يوضح-خطوات-نقل-العفش-داخل-ال",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "قط-أغراض-للمحرقة-الكويت-نقل-الأثاث-وال",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "كراتين-للبيع-في-الكويت-أفضل-صناديق-ك",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كم-تستغرق-عملية-نقل-عفش-في-حولي؟-تعرف-عل",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كم-سعر-نقل-العفش-في-الكويت؟-الدليل-الكا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كم-سعر-نقل-العفش-في-الكويت؟-خصم-40-فك-وترك",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كم-سعر-نقل-عفش-السالمية-دليل-أسعار-نقل",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كيف-تتم-عملية-فك-وتركيب-وتغليف-الأثاث-ب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كيف-تتم-عملية-نقل-عفش-الكويت-خطوة-بخطوة",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كيف-تحصل-على-نقل-عفش-رخيص-في-الكويت-دون",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كيف-تختار-أفضل-شركة-نقل-عفش-في-الكويت؟-د",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كيف-تختار-شركة-نقل-عفش-بالكويت-بدون-ما-ت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كيف-تختار-شركة-نقل-عفش-في-الكويت؟-دليل-ش",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كيف-تعرف-أن-شركة-نقل-العفش-موثوقة؟-10-علا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "كيف-تنتقل-إلى-منزل-جديد-في-الكويت؟-30-خطو",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "لماذا-تختلف-طريقة-نقل-العفش-بين-محافظا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "لماذا-تزدحم-مواعيد-نقل-العفش-في-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "لماذا-نحن-أفضل-شركة-نقل-عفش-بالكويت؟-خب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "ما-الذي-يجعلنا-أفضل-شركة-نقل-عفش-في-الكو",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "من-داخل-مواقع-العمل-شاهد-كيف-ننفذ-عملي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "من-نحن",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نجار-ايكيا-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نجار-تركيب-أثاث-ايكيا-الكويت-تركيب-احت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نصائح-من-شركة-نقل-عفش-الكويت-قبل-نقل-أثا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-أثاث-الكويت-الدليل-الشامل-لاختي",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-أثاث-الكويت-بأعلى-جودة",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-أثاث-الكويت-بخصومات-تصل-إلى-40-فك-وتر",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-أثاث-مستعمل-في-الكويت-نقل-آمن-للأ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-أثاث-منزلي-الكويت-عمالة-متخصصة-لحم",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-أغراض-بالكويت-خدمة-منظمة-لنقل-ال",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-24-ساعة-رخيص-في-الكويت-أفضل-شركة-ن",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-اقتصادي-بالكويت-أفضل-شركة-نقل",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الأحمدي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الأحمدي-66086563-أفضل-شركة-نقل-أثاث-في",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الأحمدي-خبرة،-أمان،-وسرعة-في",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الأحمدي-خدمات-احترافية-بأسع",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الأحمدي-والسالمية-وحولي-بأمان",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الاحمدي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الاحمدي-66086563-شركة-نقل-أثاث-احتراف",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الاحمدي-بالكويت-66086563-خصم-40-وصول-خل",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الاحمدي-بالكويت-66086563-خصم-40-وصول-خلال",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الاحمدي-خدمة-احترافية-بأسعار-م",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الجهراء",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الجهراء-أفضل-شركة-نقل-أثاث-في-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الجهراء-خصم-30-وفك-وتركيب-مجاني-66086563",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الجهراء-دليل-شامل-لخدمة-احتر",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الجهراء-هاف-لوري-ونجار-ايكيا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-السالمية",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-السالمية-66086563",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-السالمية-الكويت-دليل-عملي-شا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-السالمية-خصم-30-فك-وتغليف-وتركيب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-السالمية-خصم-40-رقم-نقل-عفش-حولي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-السالمية-وحولي-أفضل-شركة-نقل-ج",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الصباحية-بأفضل-الأسعار-شركة-نق",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-العاصمة-هاف-لوري-ونجار-ايكيا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الفروانية",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الفروانية-هاف-لوري-ونجار-ايك",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-24-ساعة-أفضل-شركة-نقل-أثا",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-66086563-بأسعار-تنافسية-وخدمة",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-66086563-خدمات-احترافية-في-الأ",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-أفضل-شركة-لنقل-الأثاث",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-أفضل-شركة-نقل-أثاث-بال",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-أفضل-شركة-نقل-أثاث-بجمي",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-أفضل-شركة-نقل-أثاث-رخيص",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-أفضل-شركة-نقل-أثاث-في-ا",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-أفضل-شركة-نقل-أثاث-في-جم",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-أفضل-شركة-نقل-عفش-في-ال",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-الدليل-الشامل-لخدمات",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-الدليل-اللي-يتمناه-أي-شخ",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-انستقرام-شاهد-أحدث-أعما",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-بأسعار-تبدأ-من-20-دينار-فك",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-بأسعار-رخيصة-خدمة-احت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-بأفضل-الأسعار-تبدأ-من-15-د",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-بأقل-سعر-يبدأ-من-15دينار-خ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-بأمان-واحترافية-اتصل-66086563",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-باحترافية-عالية-مع-فك-وت",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-باحترافية-فك-وتركيب-وتغ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-باحترافية-كاملة-أفضل-ش",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-بخصم-40-فك-وتركيب-مجاني-خل",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-خصم-30-فك-وتغليف-وتركيب-مج",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-خصم-40-رقم-نقل-عفش-66086563-فك-وتر",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-خصم-40-فك-وتركيب-مجاني-وخد",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-دليل-شامل-لاختيار-أفض",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-رقم-نقل-عفش-الكويت-66086563-أ",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-الكويت-في-العمارات-والأدوار-ال",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-الكويت-في-ظل-الأحداث-الجارية-با",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-المنطقة-العاشرة-بالكويت-فك-و",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-المهبولة-الكويت-66086563-اسعار-تشمل",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-المهبولة-الكويت-66086563-نقل-أثاث-في-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-ام-الهيمان",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-بأعلى-جودة-في-الكويت-وسعر-رخيص",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-باحترافية-كاملة-رقم-نقل-عفش-سر",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-بالقطعة-في-الكويت-نقل-ثلاجه-وغ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-بخصم-30-فك-وتركيب-مجاني-خلال-ساعة",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-جابر-الاحمد-رقم-نقل-عفش-جابر-ال",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-جميع-المناطق-مع-الفك-والتركيب-و",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-جميع-مناطق-الكويت-66086563",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-جميع-مناطق-الكويت-66086563-خصم-40-خدمة-خ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-66086563-أفضل-شركة-نقل-عفش-بحولي-ب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-أفضل-خدمات-نقل-الأثاث-في",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-أفضل-شركة-نقل-أثاث-حولي-بأ",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-أفضل-شركة-نقل-أثاث-في-حول",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-أفضل-شركة-نقل-عفش-بالكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-أفضل-شركة-نقل-عفش-بحولي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-الكويت-دليل-احترافي-شام",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-الكويت-دليل-شامل-بخبرة-ع",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-بأسعار-رخيصة-وبأسرع-وقت-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-خصم-30-فك-وتركيب-مجاني-أفضل-ش",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-حولي-والسالمية-وجميع-محافظات-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-داخل-الكويت-خلال-ساعة-فك-وتركي",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-رخيص-24-ساعة-خدمة-نقل-أثاث-فورية",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-رخيص-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-رخيص-الكويت-66086563-خدمات-النقل-والت",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-رخيص-الكويت-66086563-رقم-نقل-عفش-الكوي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-رخيص-الكويت-أفضل-رقم-نقل-عفش-ا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-رخيص-بالكويت-66086563-خصومات-تصل-إلى-40-م",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-رخيص-بالكويت-أفضل-الأسعار-مع",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-رخيص-في-الكويت-أسعار-اقتصادي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-رخيص-في-الكويت-مع-عمال-محترفين",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-سريع-خلال-ساعة-بخصم-30-فك-وتركيب-م",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-سريع-ورخيص-خلال-ساعه-اتصل-ولا-ت",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-سريع-ومضمون-نقل-عفش-الحسن-والح",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-سعد-العبدالله-66086563-نقل-أثاث-في-سعد",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-سعد-العبدالله-الكويت-66086563",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-شامل-الفك-والتركيب-الحسن-والحس",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-صباح-الأحمد-خدمات-احترافية-م",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-صباح-السالم-أفضل-شركة-نقل-أثاث",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-صباح-السالم-شركة-محترفة-مع-فك-و",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-فك-وتركيب-بدون-خدوش-أو-أضرار-في",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-فك-وتركيب-في-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-فك-وتركيب-في-الكويت-اسعار-ممتا-2",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-فك-وتركيب-في-الكويت-اسعار-ممتاز",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-في-الجهراء-24-ساعة-أفضل-شركة-مع",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-في-الكويت-خدمة-نقل-عفش-بخصم-30-وفك",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-في-الكويت-فك-وتركيب-احترافي-ون",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-في-جميع-مناطق-الكويت-دليل-خدم",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-قريب-مني-أسرع-خدمات-نقل-الأثاث-ف",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-قريب-مني-في-الكويت-شركة-نقل-عفش",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير-أفضل-شركة-نقل-أثا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير-أفضل-شركة-نقل-أثا-2",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير-أفضل-شركة-نقل-أثاث-2",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير-تجربة-نقل-ذكية-ب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير-خدمات-احترافية",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير-خدمة-احترافية-ب",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير-خصم-30-فك-وتغليف-وتر",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مبارك-الكبير-والأحمدي-بأسعار-ر",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مدينة-الكويت-أفضل-شركة-نقل-أثا",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-مستعجل-في-الكويت-أفضل-خدمة-نقل",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "نقل-عفش-مع-التغليف-الاحترافي-في-الكويت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-من-وإلى-جميع-مناطق-الكويت-فك-وت",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "نقل-عفش-موجودين-بكل-مكان-أفضل-شركة-نقل",
+      "status": 301,
+      "expected": 301,
+      "ok": true,
+      "location": "/"
+    },
+    {
+      "path": "هاف-لوري-الكويت-24-ساعة-أرخص-سعر-رقم-مباش",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "هاف-لوري-الكويت-الدليل-الكامل-لاختيار",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "هاف-لوري-الكويت-خدمة-نقل-عفش-وبضائع-بس",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "هاف-لوري-الكويت-نقل-عفش-الكويت-جميع-ال",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "هاف-لوري-حولي",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "هاف-لوري-نقل-عفش-بالكويت-أرخص-وأسرع-خد",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "وانيت-نقل-عفش-في-الكويت-نقل-سريع-للأث",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    },
+    {
+      "path": "وظائف-الكويت-2026-ماذا-بعد-الحصول-على-وظيف",
+      "status": 200,
+      "expected": 200,
+      "ok": true,
+      "location": null
+    }
+  ],
+  "external": [
+    {
+      "url": "http://66086563",
+      "error": "HTTPConnectionPool(host='66086563', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='66086563"
+    },
+    {
+      "url": "https://6packersandmovers.in/moving-tips/common-moving-mistakes/?utm_source=chatgpt.com",
+      "status": 200
+    },
+    {
+      "url": "https://afshdar.com/?utm_source=chatgpt.com",
+      "status": 200
+    },
+    {
+      "url": "https://census.csb.gov.kw/CensusData",
+      "status": 200
+    },
+    {
+      "url": "https://census.csb.gov.kw/Census_Gov",
+      "status": 200
+    },
+    {
+      "url": "https://developers.google.com/search/docs",
+      "status": 200
+    },
+    {
+      "url": "https://e.gov.kw",
+      "status": 403
+    },
+    {
+      "url": "https://eafsh.com/?utm_source=chatgpt.com",
+      "status": 200
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Moving",
+      "status": 403
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Moving_company",
+      "status": 403
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Packing",
+      "status": 403
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Packing_material",
+      "status": 403
+    },
+    {
+      "url": "https://example.com",
+      "status": 200
+    },
+    {
+      "url": "https://kuwait-sb.com/?utm_source=chatgpt.com",
+      "error": "HTTPSConnectionPool(host='kuwait-sb.com', port=443): Max retries exceeded with url: /?utm_source=chatgpt.com (Caused by NameResolutionError("
+    },
+    {
+      "url": "https://kuwait.alcoupon.com/ar/hala-february-offers-promo-codes-and-discounts?utm_source=chatgpt.com",
+      "status": 200
+    },
+    {
+      "url": "https://kuwaitfireworks.com/hala-february-celebrations/?utm_source=chatgpt.com",
+      "status": 403
+    },
+    {
+      "url": "https://kuwaitlocal.com/business/naqleafshkuwait?utm_source=chatgpt.com",
+      "status": 403
+    },
+    {
+      "url": "https://maps.google.com",
+      "status": 200
+    },
+    {
+      "url": "https://moci.gov.kw/ar/e-service/consumer-protection-and-commercial-control-sector/",
+      "status": 403
+    },
+    {
+      "url": "https://moci.gov.kw/ar/knon-hmy-lmsthlk/",
+      "status": 403
+    },
+    {
+      "url": "https://moz.com/learn/seo/what-is-seo",
+      "status": 403
+    },
+    {
+      "url": "https://naklkw.com/?utm_source=chatgpt.com",
+      "status": 200
+    },
+    {
+      "url": "https://souqnakw.com/",
+      "status": 200
+    },
+    {
+      "url": "https://souqnakw.com/ac-repair/",
+      "status": 200
+    },
+    {
+      "url": "https://souqnakw.com/furniture-assembly/",
+      "status": 200
+    },
+    {
+      "url": "https://souqnakw.com/home-cleaning/",
+      "status": 200
+    },
+    {
+      "url": "https://souqnakw.com/jobs/",
+      "status": 200
+    },
+    {
+      "url": "https://souqnakw.com/moving/",
+      "status": 200
+    },
+    {
+      "url": "https://souqnakw.com/sofa-carpet-cleaning/",
+      "status": 200
+    },
+    {
+      "url": "https://tangedkwt.com/furnituretransfer/archives/2377?utm_source=chatgpt.com",
+      "status": 404
+    },
+    {
+      "url": "https://timeskuwait.com/five-kuwait-areas-home-to-1-47-million-residents-salmiya-leads-the-rest-with-358800-residents/",
+      "status": 200
+    },
+    {
+      "url": "https://tsawq.me/kw/en/offers/366550/Big-C-Old-Souq-Salmiya-offers-fr-20-to-26-Feb-2025--Hala-February?utm_source=chatgpt.com",
+      "status": 404
+    },
+    {
+      "url": "https://wa.me/96566086563",
+      "status": 200
+    },
+    {
+      "url": "https://www.baladia.gov.kw",
+      "status": 200
+    },
+    {
+      "url": "https://www.consumerreports.org/",
+      "status": 403
+    },
+    {
+      "url": "https://www.consumerreports.org/home-garden/moving/",
+      "status": 403
+    },
+    {
+      "url": "https://www.csb.gov.kw/",
+      "status": 200
+    },
+    {
+      "url": "https://www.e.gov.kw",
+      "status": 403
+    },
+    {
+      "url": "https://www.facebook.com/naqlafshq8",
+      "status": 200
+    },
+    {
+      "url": "https://www.forbes.com",
+      "status": 403
+    },
+    {
+      "url": "https://www.google.com/business/",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/search?q=https://kuwaitfurnituremoving.com/%25d8%25a3%25d8%25b3%25d8%25b9%25d8%25a7%25d8%25b1-%25d9%2586%25d9%2582%25d9%2584-%25d8%25a7%25d9%2584%25d8%25b9%25d9%2581%25d8%25b4-%25d9%2581%25d9%258a-%25d8%25a7%25d9%2584%25d9%2583%25d9%2588%25d9%258a%25d8%25aa-2026-%25d8%25ae%25d8%25b5%25d9%2585-30-%25d9%2581%25d9%2583-%25d9%2588%25d8%25aa%25d8%25ba%25d9%2584%25d9%258a%25d9%2581-%25d9%2588/",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/search?q=https://kuwaitfurnituremoving.com/%25d9%2586%25d9%2582%25d9%2584-%25d8%25b9%25d9%2581%25d8%25b4-%25d8%25a7%25d9%2584%25d9%2583%25d9%2588%25d9%258a%25d8%25aa-%25d8%251%25d8%25af%25d9%2588%25d8%25a7%25d8%25b1-%25d8%25a7%25d9%2584/",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/search?q=https://kuwaitfurnituremoving.com/%25d9%2586%25d9%2582%25d9%2584-%25d8%25b9%25d9%2581%25d8%25b4-%25d8%25a7%25d9%2584%25d9%2583%25d9%2588%25d9%258a%25d8%25aa-%25d8%25a8%25d8%25af%25d9%2588%25d9%2586-%25d8%25ae%25d8%25af%25d9%2588%25d8%25b4-%25d8%25a3%25d9%2588-%25d8%25a3%25d8%25b6%25d8%25b1%25d8%25a7%25d8%25b1-%25d9%2581%25d9%258a/",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/search?q=https://kuwaitfurnituremoving.com/%25d9%2586%25d9%2582%25d9%2584-%25d8%25b9%25d9%2581%25d8%25b4-%25d9%2581%25d9%258a-%25d8%25a7%25d9%2584%25d9%2583%25d9%2588%25d9%258a%25d8%25aa-%25d8%25a8%25d8%25af%25d9%2588%25d9%2586-%25d8%25ae%25d8%25af%25d9%2585%25d8%25a7%25d8%25aa-%25d8%25a7%25d8%25ad%25d8%25aa%25d8%25b1%25d8%25a7%25d9%2581%25d9%258a%25d8%25a9/",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/search?q=https://kuwaitfurnituremoving.com/%25d9%2586%25d9%2582%25d9%2584-%25d8%25b9%25d9%2581%25d8%25b4-%25d9%2581%25d9%258a-%25d8%25a7%25d9%2584%25d9%2583%25d9%2588%25d9%258a%25d8%25aa-%25d8%25a8%25d8%25af%25d9%2588%25d9%2586-%25d8%25ae%25d8%25af%25d9%2588%25d8%25b4-%25d8%25a3%25d9%2588-%25d8%25a3%25d8%25b6%25d8%25b1%25d8%25a7%25d8%25b1-%25d9%2581%25d9%258a/",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/search?q=https://kuwaitfurnituremoving.com/%25d9%2586%25d9%2582%25d9%2584-%25d8%25b9%25d9%2581%25d8%25b4-%25d9%2581%25d9%258a-%25d8%25a7%25d9%2584%25d9%2583%25d9%2588%25d9%258a%25d8%25aa-%25d9%2585%25d8%25a8%25d8%25a7%25d8%25b1%25d9%2583-%25d8%25a7%25d9%2584%25d9%2583%25d8%25a8%25d9%258a%25d8%25b1-%25d8%25ae%25d8%25af%25d9%2585%25d8%25a7%25d8%25aa-%25d8%25a7%25d8%25ad%25d8%25aa%25d8%25b1%25d8%25a7%25d9%2581%25d9%258a%25d8%25a9/",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/search?q=https://kuwaitfurnituremoving.com/%25d9%2587%25d8%25a7%25d9%2581-%25d9%2584%25d9%2588%25d8%25b1%25d9%258a-%25d8%25a7%25d9%2584%25d9%2583%25d9%2588%25d9%258a%25d8%25aa-%25d9%2586%25d9%2582%25d9%2584-%25d8%25b9%25d9%2581%25d8%25b4-%25d8%25a7%25d9%2584%25d9%2583%25d9%2588%25d9%258a%25d8%25aa-%25d8%25ac%25d9%2585%25d9%258a%25d8%25b9-%25d8%25a7/",
+      "status": 200
+    },
+    {
+      "url": "https://www.google.com/search?q=https://kuwaitfurnituremoving.com/%D9%86%D9%82%D9%84-%D8%B9%D9%81%D8%B4-%D9%81%D9%83-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D9%85%D9%85%D8%AA%D8%A7%D8%B2/",
+      "status": 200
+    },
+    {
+      "url": "https://www.gov.kw",
+      "error": "HTTPSConnectionPool(host='www.gov.kw', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www"
+    },
+    {
+      "url": "https://www.homeadvisor.com/",
+      "status": 403
+    },
+    {
+      "url": "https://www.ikea.com/kw/",
+      "status": 200
+    },
+    {
+      "url": "https://www.instagram.com/_naql__afsh?igsh=cTdiNTg4dGxvNzds",
+      "status": 200
+    },
+    {
+      "url": "https://www.jysk.com.kw/",
+      "status": 403
+    },
+    {
+      "url": "https://www.kbc.gov.kw",
+      "status": 403
+    },
+    {
+      "url": "https://www.linkedin.com/",
+      "status": 200
+    },
+    {
+      "url": "https://www.manpower.gov.kw/",
+      "error": "HTTPSConnectionPool(host='www.manpower.gov.kw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection("
+    },
+    {
+      "url": "https://www.moci.gov.kw",
+      "status": 403
+    },
+    {
+      "url": "https://www.moci.gov.kw/ar/knon-hmy-lmsthlk/",
+      "status": 403
+    },
+    {
+      "url": "https://www.moj.gov.kw/",
+      "status": 200
+    },
+    {
+      "url": "https://www.moverscorp.com/moving_guide/avoid_mistakes/?utm_source=chatgpt.com",
+      "status": 406
+    },
+    {
+      "url": "https://www.moving.com/",
+      "status": 200
+    },
+    {
+      "url": "https://www.moving.com/tips/",
+      "status": 403
+    },
+    {
+      "url": "https://www.movingsolutions.in/guide/common-moving-mistakes-and-how-to-avoid-them/?utm_source=chatgpt.com",
+      "status": 200
+    },
+    {
+      "url": "https://www.osha.gov",
+      "status": 403
+    },
+    {
+      "url": "https://www.osha.gov/",
+      "status": 403
+    },
+    {
+      "url": "https://www.paci.gov.kw",
+      "error": "HTTPSConnectionPool(host='www.paci.gov.kw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host"
+    },
+    {
+      "url": "https://www.paci.gov.kw/",
+      "error": "HTTPSConnectionPool(host='www.paci.gov.kw', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host"
+    },
+    {
+      "url": "https://www.statista.com",
+      "status": 200
+    },
+    {
+      "url": "https://www.thespruce.com/",
+      "status": 460
+    },
+    {
+      "url": "https://www.usa.gov/housing-help",
+      "status": 200
+    },
+    {
+      "url": "https://www.waneetkw.com/en/posts/furniture-moving-in-kuwait?utm_source=chatgpt.com",
+      "error": "HTTPSConnectionPool(host='www.waneetkw.com', port=443): Max retries exceeded with url: /en/posts/furniture-moving-in-kuwait?utm_source=chatg"
+    },
+    {
+      "url": "https://www.waneetkw.com/en/posts/kuwait-furniture-pickup-truck-service?utm_source=chatgpt.com",
+      "error": "HTTPSConnectionPool(host='www.waneetkw.com', port=443): Max retries exceeded with url: /en/posts/kuwait-furniture-pickup-truck-service?utm_s"
+    },
+    {
+      "url": "https://www.wikihow.com/Move-Furniture",
+      "status": 200
+    },
+    {
+      "url": "https://www.wikihow.com/Move-House",
+      "status": 200
+    },
+    {
+      "url": "https://www.wikihow.com/Pack-for-a-Move",
+      "status": 200
+    },
+    {
+      "url": "https://youtube.com/@naqlafshnasthi",
+      "status": 200
+    }
+  ]
+}

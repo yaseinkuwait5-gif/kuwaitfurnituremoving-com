@@ -1,0 +1,26 @@
+{
+  "checked": 191,
+  "available": 187,
+  "unavailable": [
+    {
+      "original": "https://images.unsplash.com/photo-1616628189835-7b4f7e6a2cf2",
+      "src": "https://images.unsplash.com/photo-1616628189835-7b4f7e6a2cf2",
+      "error": "404 Client Error: Not Found for url: https://images.unsplash.com/photo-1616628189835-7b4f7e6a2cf2"
+    },
+    {
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kuwait_governorates_english.png",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kuwait_governorates_english.png",
+      "error": "403 Client Error: Forbidden for url: https://upload.wikimedia.org/wikipedia/commons/0/06/Kuwait_governorates_english.png"
+    },
+    {
+      "original": "https://www.mepmiddleeast.com/cloud/2024/11/14/66KN8Wd1-Kuwait-2323x1406-1-1200x900.png",
+      "src": "https://www.mepmiddleeast.com/cloud/2024/11/14/66KN8Wd1-Kuwait-2323x1406-1-1200x900.png",
+      "error": "405 Client Error: Not Allowed for url: https://www.mepmiddleeast.com/cloud/2024/11/14/66KN8Wd1-Kuwait-2323x1406-1-1200x900.png"
+    },
+    {
+      "original": "https://www.researchgate.net/publication/276501493/figure/fig1/AS%3A613507116576794%401523282903328/Al-Jahra-Residential-Area-and-Neighboring-Areas-in-Kuwait.png",
+      "src": "https://www.researchgate.net/publication/276501493/figure/fig1/AS%3A613507116576794%401523282903328/Al-Jahra-Residential-Area-and-Neighboring-Areas-in-Kuwait.png",
+      "error": "403 Client Error: Forbidden for url: https://www.researchgate.net/publication/276501493/figure/fig1/AS%3A613507116576794%401523282903328/Al-Jahra-Residential-Area-and-Neighboring-A"
+    }
+  ]
+}

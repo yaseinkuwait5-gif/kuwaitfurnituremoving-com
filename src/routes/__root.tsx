@@ -81,11 +81,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "الحسن والحسين | نقل عفش الكويت" },
-      { name: "description", content: "نقل وتغليف وفك وتركيب الأثاث في جميع محافظات الكويت. تواصل مع الحسن والحسين على 66086563." },
       { name: "author", content: "الحسن والحسين لنقل الأثاث" },
-      { property: "og:title", content: "الحسن والحسين | نقل عفش الكويت" },
-      { property: "og:description", content: "نقل أثاث من أول قطعة إلى آخرها في جميع محافظات الكويت." },
+      { property: "og:site_name", content: "الحسن والحسين لنقل العفش" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

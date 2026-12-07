@@ -6,13 +6,15 @@ import { Input } from "@/components/ui/input";
 import { contentHead, contentManifest } from "@/lib/content";
 
 export const Route = createFileRoute("/blog")({
-  validateSearch: (search: Record<string, unknown>) => ({ q: typeof search["q"] === "string" ? search["q"] : "", page: Math.max(1, Number(search["page"]) || 1) }),
-  head: () => contentHead("مقالات ودليل نقل الأثاث | الحسن والحسين الكويت", "تصفح جميع المقالات والخدمات والمناطق ونصائح نقل الأثاث من موقع الحسن والحسين لنقل عفش الكويت."),
+  validateSearch: (search: Record<string, unknown>): { q?: string; page?: number } => ({ ...(typeof search["q"] === "string" ? { q: search["q"] } : {}), ...(search["page"] !== undefined ? { page: Math.max(1, Number(search["page"]) || 1) } : {}) }),
+  head: ({ match }) => { const q = match.search.q ?? ""; const page = match.search.page ?? 1; const query = new URLSearchParams(); if (q) query.set("q", q); if (page > 1) query.set("page", String(page)); return contentHead(`مقالات ودليل نقل الأثاث${page > 1 ? ` — صفحة ${page}` : ""} | الحسن والحسين الكويت`, "تصفح المقالات والخدمات والمناطق ونصائح نقل الأثاث من موقع الحسن والحسين لنقل عفش الكويت.", `/blog/${query.size ? `?${query}` : ""}`, { noindex: Boolean(q) }); },
   component: Blog,
 });
 
 function Blog() {
-  const { q, page } = Route.useSearch();
+  const search = Route.useSearch();
+  const q = search.q ?? "";
+  const page = search.page ?? 1;
   const navigate = useNavigate({ from: "/blog" });
   const entries = contentManifest.filter(item => item.path && item.path !== "blog" && `${item.title} ${item.description}`.includes(q));
   const totalPages = Math.max(1, Math.ceil(entries.length / 18));
