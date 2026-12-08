@@ -36,3 +36,5 @@ use the editor.
 - Apply the explicit merger map with request middleware for HTTP 301 and route guards for client navigation; retained slugs must never be redirected by category inference.
 - Map topic-parent assignments to existing retained pages instead of creating new URLs, and exclude merged sources from normal archives and sitemaps.
 - Preserve trailing slashes in the router so imported WordPress URLs return their content without temporary normalization redirects.
+- Build JSON-LD only through src/lib/schema.ts and in-body internal links through internalLinks() in src/lib/content.ts, so every page stays consistent.
+- Regenerate public/sitemap.xml with scripts/build-sitemap.py after content or URL changes; it excludes merged 301 sources.

@@ -4,7 +4,10 @@ import { Button } from "@/components/ui/button";
 import { BookingForm } from "@/components/booking-form";
 import { ContactButtons, MovingLayout } from "@/components/moving-layout";
 import { areas, business, services } from "@/lib/moving";
-import { contentHead, contentQueryOptions } from "@/lib/content";
+import { contentHead, contentQueryOptions, internalLinks } from "@/lib/content";
+import { businessNode, faqNode, jsonLd, serviceNode, websiteNode } from "@/lib/schema";
+import { siteUrl } from "@/lib/seo";
+import { EditorialBlock, FaqSection } from "@/components/editorial-block";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { pageAssignments } from "@/lib/seo";
 import { PreservedArticles } from "@/components/preserved-articles";
@@ -17,7 +20,11 @@ import sofa from "@/assets/sofa-room.webp.asset.json";
 
 export const Route = createFileRoute("/")({
   loader: ({ context }) => context.queryClient.ensureQueryData(contentQueryOptions(702)),
-  head: () => ({ ...contentHead(pageAssignments[""]?.title ?? "نقل عفش الكويت | الحسن والحسين", "نقل عفش الكويت مع الحسن والحسين: فك وتركيب وتغليف الأثاث في المحافظات الست. اتصل 66086563 أو أرسل تفاصيل النقلة عبر واتساب لطلب عرض سعر.", "/"), scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "MovingCompany", name: "الحسن والحسين لنقل العفش", url: "https://kuwait-furniture-moving.lovable.app/", telephone: "+96566086563", areaServed: "Kuwait" }) }] }),
+  head: ({ loaderData }) => {
+    const description = "نقل عفش الكويت مع الحسن والحسين: فك وتركيب وتغليف الأثاث في المحافظات الست. اتصل 66086563 أو أرسل تفاصيل النقلة عبر واتساب لطلب عرض سعر.";
+    const faq = loaderData?.editorial?.faq;
+    return { ...contentHead(pageAssignments[""]?.title ?? "نقل عفش الكويت | الحسن والحسين", description, "/"), scripts: [jsonLd([businessNode, websiteNode, serviceNode({ name: pageAssignments[""]?.keyword ?? "نقل عفش الكويت", description, url: `${siteUrl}/` }), ...(faq?.length ? [faqNode(faq)] : [])])] };
+  },
   component: Index,
 });
 
@@ -36,7 +43,7 @@ function Index() {
     <section id="gallery" className="section-space"><div className="site-container"><div className="section-heading"><div><span className="eyebrow">من أعمالنا</span><h2>كل قطعة، تستاهل العناية</h2></div><Button asChild variant="link"><a href="#original-gallery">كل الصور والفيديوهات<ArrowUpLeft /></a></Button></div><div className="gallery-grid">{[{asset:living,title:"عناية بأثاث غرف المعيشة"},{asset:dining,title:"نقل وتركيب طاولات الطعام"},{asset:sofa,title:"ترتيب الأثاث في مكانه الجديد"}].map(item => <figure key={item.title}><img src={item.asset.url} alt={item.title} loading="lazy" width={640} height={480} /><figcaption>{item.title}</figcaption></figure>)}</div></div></section>
     {homeSections.map(section => { const id = section.id === "services" ? "service-details" : section.id === "areas" ? "area-details" : section.id === "gallery" ? "original-gallery" : section.id; return <section key={id} id={id} className="content-section"><div className="site-container"><details open={["content-1","pricing","faq"].includes(id)}><summary>{section.title}</summary><div className="original-content" dangerouslySetInnerHTML={{ __html: optimizeContentImages(section.html, section.title) }} /></details></div></section>; })}
     <PreservedArticles />
-    {home.editorial && <section className="content-section"><div className="site-container original-content"><h2>{home.editorial.heading}</h2><p>{home.editorial.intro}</p><ul>{home.editorial.points.map(point => <li key={point}>{point}</li>)}</ul></div></section>}
+    <section className="content-section"><div className="site-container"><EditorialBlock editorial={home.editorial} links={internalLinks("")} /><FaqSection faq={home.editorial?.faq} /></div></section>
     <section className="section-space"><div className="site-container"><div className="section-heading"><div><span className="eyebrow">نقلة أسهل تبدأ بمكالمة</span><h2>جاهزين لنقلتك الجاية</h2><p>أرسل تفاصيلك، وخلّ الباقي علينا.</p></div><ContactButtons /></div><p className="text-xs text-muted-foreground flex items-center gap-2"><Check size={15} />السعر النهائي حسب حجم الأثاث والدور والمصعد والمسافة والخدمات المطلوبة.</p></div></section>
   </MovingLayout>;
 }

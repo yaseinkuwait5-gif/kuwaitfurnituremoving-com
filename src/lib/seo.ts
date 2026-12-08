@@ -1,6 +1,6 @@
 import plan from "@/content/seo/plan.json";
 
-export const siteUrl = "https://kuwait-furniture-moving.lovable.app";
+export const siteUrl = "https://kuwaitfurnituremoving.com";
 export const permanentRedirects: Record<string, string> = plan.redirects;
 export type PageAssignment = { id: number; title: string; keyword: string; parentGroup: string; parentPath: string };
 export const pageAssignments: Record<string, PageAssignment> = plan.assignments;

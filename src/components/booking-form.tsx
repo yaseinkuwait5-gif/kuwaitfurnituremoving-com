@@ -23,5 +23,5 @@ export function BookingForm() {
     <label>نوع الخدمة<select name="service" defaultValue={services[0]}>{services.map(service => <option key={service}>{service}</option>)}</select></label>
     <label>تاريخ النقل<Input name="date" type="date" /></label>
     <label className="form-full">تفاصيل إضافية<textarea name="notes" rows={2} placeholder="الدور، وجود مصعد، قطع ثقيلة أو حساسة..." /></label>
-    </div><Button className="h-12 w-full" type="submit"><MessageCircle />اطلب عرض سعرك عبر واتساب<ArrowUpLeft /></Button><p className="form-note">بياناتك تُستخدم لترتيب النقل فقط. تأكيد الحجز بعد الاتفاق.</p>{sent && <div role="status" className="booking-status">طلبك جاهز؛ أرسله من واتساب لإكمال التواصل.<a href={destination} target="_blank" rel="noopener noreferrer">فتح واتساب مجدداً</a></div>}</form></div></section>;
+    </div><Button className="whatsapp-button h-12 w-full" type="submit"><MessageCircle />اطلب عرض سعرك عبر واتساب<ArrowUpLeft /></Button><p className="form-note">بياناتك تُستخدم لترتيب النقل فقط. تأكيد الحجز بعد الاتفاق.</p>{sent && <div role="status" className="booking-status">طلبك جاهز؛ أرسله من واتساب لإكمال التواصل.<a href={destination} target="_blank" rel="noopener noreferrer">فتح واتساب مجدداً</a></div>}</form></div></section>;
 }

@@ -5,8 +5,10 @@ import editorialData from "@/content/seo/editorial.json";
 import { contentUrl, normalizeContentPath, pageAssignments, redirectTarget, siteUrl } from "@/lib/seo";
 import { optimizeContentImages } from "@/lib/content-images";
 import { optimizeContentLinks } from "@/lib/content-links";
+import type { FaqItem } from "@/lib/schema";
+import plan from "@/content/seo/plan.json";
 
-export type Editorial = { description: string; intro: string; heading: string; points: string[] };
+export type Editorial = { description: string; intro: string; heading: string; points: string[]; faq?: FaqItem[] };
 const editorials: Record<string, Editorial> = editorialData;
 export type ContentPage = (typeof manifest)[number] & { html: string; editorial?: Editorial };
 const pageModules = import.meta.glob<{ default: ContentPage }>("../content/pages/*.json");
@@ -36,7 +38,7 @@ export function contentQueryOptions(id: number) {
       const assignment = pageAssignments[original.path];
       const editorial = editorials[String(id)];
       const title = assignment?.title ?? original.title;
-      return { ...original, title, html: optimizeContentLinks(optimizeContentImages(original.html, title)), ...(editorial ? { description: editorial.description, editorial } : {}) };
+      return { ...original, title, html: removeRetiredPhone(optimizeContentLinks(optimizeContentImages(original.html, title))), ...(editorial ? { description: editorial.description, editorial } : {}) };
     },
   });
 }
@@ -53,3 +55,39 @@ export function relatedContent(path: string) {
 }
 
 export { contentUrl };
+
+const retiredPhone = /(?:\+?965[\s-]?)?9[\s-]?8[\s-]?9[\s-]?1[\s-]?2[\s-]?0[\s-]?0[\s-]?2/g;
+/** The old number 98912002 is no longer in service: show the current number wherever it appeared. */
+export function removeRetiredPhone(html: string) {
+  return html.replace(retiredPhone, "66086563");
+}
+
+export type InternalLink = { path: string; label: string };
+const pillarPaths = [...new Set(Object.values(plan.parents).map(normalizeContentPath))].filter(path => path && path !== "blog");
+
+function linkFor(path: string): InternalLink | undefined {
+  const page = contentManifest.find(item => item.path === path);
+  if (!page) return;
+  const keyword = pageAssignments[path]?.keyword;
+  return { path, label: keyword && keyword !== "—" ? keyword : page.title };
+}
+
+/** 3-5 in-body links per retained page: homepage, topic parent, then rotating siblings and pillars. */
+export function internalLinks(path: string): InternalLink[] {
+  const self = normalizeContentPath(path);
+  const assignment = pageAssignments[self];
+  const chosen: InternalLink[] = [];
+  const add = (candidate: string) => {
+    if (chosen.length >= 4 || candidate === self || chosen.some(link => link.path === candidate)) return;
+    const link = candidate === "" ? { path: "", label: pageAssignments[""]?.keyword ?? "نقل عفش الكويت" } : linkFor(candidate);
+    if (link) chosen.push(link);
+  };
+  const rotate = (list: string[]) => { const index = Math.max(0, list.indexOf(self)); return [...list.slice(index + 1), ...list.slice(0, index)]; };
+  if (self) add("");
+  if (assignment) add(normalizeContentPath(assignment.parentPath));
+  const siblings = Object.entries(pageAssignments).filter(([, item]) => assignment && item.parentGroup === assignment.parentGroup).map(([key]) => key).sort();
+  for (const sibling of rotate(siblings.includes(self) ? siblings : [self, ...siblings])) add(sibling);
+  const seed = [...self].reduce((sum, char) => sum + char.charCodeAt(0), 0) % Math.max(1, pillarPaths.length);
+  for (const pillar of [...pillarPaths.slice(seed), ...pillarPaths.slice(0, seed)]) add(pillar);
+  return chosen;
+}
