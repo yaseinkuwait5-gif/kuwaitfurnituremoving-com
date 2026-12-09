@@ -2,6 +2,7 @@ import { createStart, createCsrfMiddleware, createMiddleware } from "@tanstack/r
 
 import { renderErrorPage } from "./lib/error-page";
 import { permanentRedirectResponse } from "./lib/seo";
+import { attachSupabaseAuth } from "@/integrations/supabase/auth-attacher";
 
 const contentRedirectMiddleware = createMiddleware().server(async ({ request, next }) => {
   return permanentRedirectResponse(request) ?? next();
@@ -36,5 +37,6 @@ const csrfMiddleware = createCsrfMiddleware({
 // user-managed Supabase project is connected, no middleware here sets Authorization, and the
 // project did not intentionally replace it.
 export const startInstance = createStart(() => ({
+  functionMiddleware: [attachSupabaseAuth],
   requestMiddleware: [errorMiddleware, contentRedirectMiddleware, csrfMiddleware],
 }));

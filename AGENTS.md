@@ -38,3 +38,7 @@ use the editor.
 - Preserve trailing slashes in the router so imported WordPress URLs return their content without temporary normalization redirects.
 - Build JSON-LD only through src/lib/schema.ts and in-body internal links through internalLinks() in src/lib/content.ts, so every page stays consistent.
 - Regenerate public/sitemap.xml with scripts/build-sitemap.py after content or URL changes; it excludes merged 301 sources.
+
+- Store editable content as validated Cloud overrides and keep imported bodies immutable; render additional body text as React text, never raw HTML.
+- Enforce content writes through authenticated server functions and admin RLS; owner role is granted only after the configured owner email is confirmed.
+- Save previous overrides through a database trigger so restoring a revision is an explicit reviewed save, not a destructive reset.

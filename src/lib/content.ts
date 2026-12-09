@@ -1,3 +1,4 @@
+import { getContentOverride } from "./cms.functions";
 import { queryOptions } from "@tanstack/react-query";
 import manifest from "@/content/manifest.json";
 import aliases from "@/content/aliases.json";
@@ -10,7 +11,7 @@ import plan from "@/content/seo/plan.json";
 
 export type Editorial = { description: string; intro: string; heading: string; points: string[]; faq?: FaqItem[] };
 const editorials: Record<string, Editorial> = editorialData;
-export type ContentPage = (typeof manifest)[number] & { html: string; editorial?: Editorial };
+export type ContentPage = (typeof manifest)[number] & { html: string; editorial?: Editorial; body?: string };
 const pageModules = import.meta.glob<{ default: ContentPage }>("../content/pages/*.json");
 export const preservedManifest = manifest;
 export const contentManifest = manifest.filter(page => !redirectTarget(page.path)).map(page => {
@@ -30,15 +31,17 @@ export function findContent(path: string) {
 export function contentQueryOptions(id: number) {
   return queryOptions({
     queryKey: ["original-content", id],
-    staleTime: Infinity,
+    staleTime: 0,
     queryFn: async () => {
       const load = pageModules[`../content/pages/${id}.json`];
       if (!load) throw new Error("الصفحة غير متاحة");
       const original = (await load()).default;
       const assignment = pageAssignments[original.path];
-      const editorial = editorials[String(id)];
-      const title = assignment?.title ?? original.title;
-      return { ...original, title, html: removeRetiredPhone(optimizeContentLinks(optimizeContentImages(original.html, title))), ...(editorial ? { description: editorial.description, editorial } : {}) };
+      const override = await getContentOverride({ data: { key: String(id) } });
+      const base = editorials[String(id)];
+      const editorial = base || override ? { description: override?.description ?? base?.description ?? original.description, intro: override?.intro ?? base?.intro ?? '', heading: override?.heading ?? base?.heading ?? '', points: override?.points ?? base?.points ?? [], faq: override?.faq ?? base?.faq ?? [] } : undefined;
+      const title = override?.title ?? assignment?.title ?? original.title;
+      return { ...original, title, description: override?.description ?? original.description, body: override?.body ?? "", html: removeRetiredPhone(optimizeContentLinks(optimizeContentImages(original.html, title))), ...(editorial ? { description: editorial.description, editorial } : {}) };
     },
   });
 }

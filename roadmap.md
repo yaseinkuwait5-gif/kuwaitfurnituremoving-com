@@ -10,3 +10,8 @@
 - [x] Audit 275 imported paths (all pass), add canonical metadata and sitemap, and verify preservation tests. 4 remote images and 34 external links are unavailable or block automated checks; retained, not deleted.
 - [ ] Finish pre-domain-move content review and ranking recovery assessment (credits exhausted). Image SEO, structured data and sitemap implemented; no ranking guarantees.
 - [ ] Activate these changes on the original domain (requires domain/hosting access and publication).
+# Content dashboard and domain
+- [x] Enable Lovable Cloud and protect edits with verified owner permissions.
+- [ ] Build content editor for homepage and retained pages with immutable slugs and saved revisions.
+- [ ] Check public rendering, admin save, permissions and mobile layout.
+- [ ] Connect kuwaitfurnituremoving.com (blocked: custom domain requires paid plan and owner DNS confirmation).

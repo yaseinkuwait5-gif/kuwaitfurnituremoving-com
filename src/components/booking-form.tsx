@@ -4,7 +4,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { bookingMessage, services, whatsappUrl } from "@/lib/moving";
 
-export function BookingForm() {
+import { homeCopyDefaults } from '@/lib/cms';
+export function BookingForm({ copy = homeCopyDefaults }: { copy?: typeof homeCopyDefaults }) {
   const [sent, setSent] = useState(false);
   const [destination, setDestination] = useState("");
   function submit(event: FormEvent<HTMLFormElement>) {
@@ -15,7 +16,7 @@ export function BookingForm() {
     setDestination(url); setSent(true);
     window.open(url, "_blank", "noopener,noreferrer");
   }
-  return <section id="booking-form" className="booking-section"><div className="site-container booking-grid"><div><span className="eyebrow">خلّ تفاصيل النقل علينا</span><h2>وين بتكون<br />نقلتك الجاية؟</h2><p>املأ بيانات نقلتك، ونتواصل معك لتأكيد التفاصيل وإعطائك تقديراً مناسباً.</p><ul className="booking-benefits"><li><Check />السعر واضح قبل الاتفاق</li><li><Check />موعد يناسبك، طوال الأسبوع</li><li><Check />فك، تغليف، نقل وتركيب</li></ul></div><form onSubmit={submit} className="quote-form"><div className="form-grid">
+  return <section id="booking-form" className="booking-section"><div className="site-container booking-grid"><div><span className="eyebrow">خلّ تفاصيل النقل علينا</span><h2>{copy.bookingTitle}</h2><p>{copy.bookingDescription}</p><ul className="booking-benefits">{copy.bookingBenefits.split("\n").filter(Boolean).map((item,i)=><li key={i}><Check />{item}</li>)}</ul></div><form onSubmit={submit} className="quote-form"><div className="form-grid">
     <label>الاسم<Input required name="name" autoComplete="name" placeholder="اسمك الكريم" /></label>
     <label>رقم الهاتف<Input required name="phone" type="tel" autoComplete="tel" pattern="[+0-9 ()-]{8,20}" placeholder="رقم للتواصل" /></label>
     <label>من وين؟<Input required name="from" placeholder="المنطقة والعنوان الحالي" /></label>
