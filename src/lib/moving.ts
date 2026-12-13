@@ -1,7 +1,7 @@
 export const business = {
   phone: "66086563",
   internationalPhone: "96566086563",
-  startingPrice: 15,
+  startingPrice: 20,
   maximumDiscount: 40,
   experienceYears: 15,
   hours: 24,
