@@ -14,3 +14,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kuwaitfurnituremoving.com/sitemap.xml
+Sitemap: https://kuwaitfurnituremoving.com/sitemap_index.xml
