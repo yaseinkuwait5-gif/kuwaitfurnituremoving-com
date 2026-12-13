@@ -13,6 +13,8 @@ export const businessNode = {
   email: "Yaseinkuwait5@gmail.com",
   priceRange: `من ${business.startingPrice} د.ك`,
   address: { "@type": "PostalAddress", streetAddress: "15 شارع تونس", addressLocality: "حولي", addressCountry: "KW" },
+  geo: { "@type": "GeoCoordinates", latitude: 29.3375, longitude: 48.0286 },
+  aggregateRating: { "@type": "AggregateRating", ratingValue: "4.9", reviewCount: "194", bestRating: "5", worstRating: "1" },
   areaServed: areas.map(name => ({ "@type": "AdministrativeArea", name })),
   openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" },
   sameAs: ["https://www.facebook.com/naqlafshq8", "https://youtube.com/@naqlafshnasthi"],
