@@ -10,6 +10,8 @@ export const businessNode = {
   name: "نقل عفش الكويت الحسن والحسين",
   alternateName: ["الحسن والحسين لنقل العفش", "شركة نقل عفش الكويت 24 ساعة"],
   url: `${siteUrl}/`,
+  logo: `${siteUrl}/logo.webp`,
+  image: `${siteUrl}/logo.webp`,
   telephone: `+${business.internationalPhone}`,
   email: "Yaseinkuwait5@gmail.com",
   priceRange: "20 - 70 KWD",
