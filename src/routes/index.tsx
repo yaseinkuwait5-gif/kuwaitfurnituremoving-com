@@ -28,7 +28,7 @@ export const Route = createFileRoute("/")({
   errorComponent: () => <p>تعذر تحميل المحتوى. أعد فتح الصفحة.</p>,
   notFoundComponent: () => <p>الصفحة غير موجودة</p>,
   head: ({ loaderData }) => {
-    const description = loaderData?.description ?? "نقل عفش الكويت مع الحسن والحسين: فك وتركيب وتغليف الأثاث في المحافظات الست. اتصل 66086563 أو أرسل تفاصيل النقلة عبر واتساب لطلب عرض سعر.";
+    const description = loaderData?.description ?? "نقل عفش الكويت الحسن والحسين افضل شركة نقل اثاث في الكويت باسعار لاتقبل المنافسة تشمل فك وتغليف وتركيب مجاني خصومات حقيقيه علي عمليات النقل الشامله وليست القطاعي";
     const faq = loaderData?.editorial?.faq;
     return { ...contentHead(loaderData?.title ?? pageAssignments[""]?.title ?? "نقل عفش الكويت | الحسن والحسين", description, "/"), scripts: [jsonLd([businessNode, websiteNode, serviceNode({ name: pageAssignments[""]?.keyword ?? "نقل عفش الكويت", description, url: `${siteUrl}/` }), ...(faq?.length ? [faqNode(faq)] : [])])] };
   },
