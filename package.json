@@ -21,7 +21,11 @@
     "rolldown": "1.2.1",
     "shell-quote": ">=1.11.0",
     "cross-spawn": "7.1.2",
-    "esbuild": "^0.28.1"
+    "esbuild": "^0.28.1",
+    "seroval": ">=1.9.8",
+    "ws": ">=8.23.4",
+    "parse5": ">=8.1.1",
+    "srvx": ">=1.0.9"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
